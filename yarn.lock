@@ -5,20 +5,20 @@ __metadata:
   version: 8
   cacheKey: 10c0
 
-"@aws-lambda-powertools/commons@npm:2.37.0":
-  version: 2.37.0
-  resolution: "@aws-lambda-powertools/commons@npm:2.37.0"
+"@aws-lambda-powertools/commons@npm:2.38.0":
+  version: 2.38.0
+  resolution: "@aws-lambda-powertools/commons@npm:2.38.0"
   dependencies:
     "@aws/lambda-invoke-store": "npm:0.3.0"
-  checksum: 10c0/e6e359c73afbf98a4046a3c7388bebf260ec60d07933c67f9a220e8e981e1c4dd73630ad1d1632c39a586c9ea5079a1772cb201ad30ecb0220a5ab73a0727980
+  checksum: 10c0/11f39d826926e8d395e7c38dd0693cc822cf5f34ae9fe73d35a5ed8451b59d2e051b83667bed9832697d00ae3eaf711b5141107725b65d7969ba31e345f43f00
   languageName: node
   linkType: hard
 
-"@aws-lambda-powertools/parser@npm:^2.37.0":
-  version: 2.37.0
-  resolution: "@aws-lambda-powertools/parser@npm:2.37.0"
+"@aws-lambda-powertools/parser@npm:^2.38.0":
+  version: 2.38.0
+  resolution: "@aws-lambda-powertools/parser@npm:2.38.0"
   dependencies:
-    "@aws-lambda-powertools/commons": "npm:2.37.0"
+    "@aws-lambda-powertools/commons": "npm:2.38.0"
     "@standard-schema/spec": "npm:^1.1.0"
   peerDependencies:
     "@middy/core": 4.x || 5.x || 6.x || 7.x
@@ -28,7 +28,7 @@ __metadata:
       optional: true
     zod:
       optional: true
-  checksum: 10c0/c70e51983417006048c1dacf35d0eb5cc0c89fb706fbbedb8cd8041fc210dbb0c3f57071014165112e671b69b9fffbf15985d987addd4abe77b2a89375a45592
+  checksum: 10c0/8f7bb21d424f37fa85b57570279993faec051a819cb1cf849de924d1a56ffcb7a5921620d484ce5e54a80a25be79dde3153d0d5dfac1dbd8c244be16e3e2acb0
   languageName: node
   linkType: hard
 
@@ -759,7 +759,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@semantic-lambda/core@workspace:packages/core"
   dependencies:
-    "@aws-lambda-powertools/parser": "npm:^2.37.0"
+    "@aws-lambda-powertools/parser": "npm:^2.38.0"
     "@opentelemetry/core": "npm:^3.0.0"
     "@opentelemetry/propagator-aws-xray": "npm:^3.0.0"
     "@opentelemetry/semantic-conventions": "npm:^1.44.0"
@@ -817,10 +817,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/aws-lambda@npm:^8.10.165":
-  version: 8.10.165
-  resolution: "@types/aws-lambda@npm:8.10.165"
-  checksum: 10c0/ac3a077fb2204b453eefe8519f74b800a79686bff288aaec8771380f7490078b36f6f29686bb9018d9b535b572e53a4ef67ed22c3796608d6f541a221aa8b7ff
+"@types/aws-lambda@npm:^8.10.166":
+  version: 8.10.166
+  resolution: "@types/aws-lambda@npm:8.10.166"
+  checksum: 10c0/d15e734618a0d2940c7985c6caf8f37129a84c737dde52c37c5a9892eee60974f5fbf4e677bee66b7265894565bdc4533105814a076d86d6706338c7fc50a362
   languageName: node
   linkType: hard
 
@@ -2087,7 +2087,7 @@ __metadata:
     "@opentelemetry/instrumentation-winston": "npm:^0.69.0"
     "@tsconfig/node20": "npm:^20.1.11"
     "@tsconfig/strictest": "npm:^2.0.9"
-    "@types/aws-lambda": "npm:^8.10.165"
+    "@types/aws-lambda": "npm:^8.10.166"
     "@types/node": "npm:^25.3.3"
     "@vitest/coverage-v8": "npm:^4.0.18"
     tsup: "npm:^8.5.1"
